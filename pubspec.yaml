@@ -1,6 +1,7 @@
-name: __
-description: A professional task manager built with Flutter.
+name: yemeni_wallets
+description: Yemeni Wallets - Manage your wallets in one application.
 publish_to: 'none'
+
 version: 1.0.0+1
 
 environment:
@@ -11,6 +12,12 @@ dependencies:
     sdk: flutter
 
   shared_preferences: ^2.3.2
-  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
 flutter:
   uses-material-design: true
